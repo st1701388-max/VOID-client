@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "voidclient",
+  "version": "${version}",
+  "name": "VOID Client",
+  "description": "A configurable client-side block highlighter with a dark red ClickGUI.",
+  "authors": ["VOID Client"],
+  "environment": "client",
+  "entrypoints": { "client": ["com.voidclient.VOIDClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
